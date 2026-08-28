@@ -1,0 +1,3 @@
+interface:
+  display_name: "Hibernate"
+  short_description: "Prepare a project for a cold restart"
