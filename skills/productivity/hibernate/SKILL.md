@@ -12,14 +12,16 @@ copy of its whole history.
 ## Establish the current truth
 
 Read the repository instructions and the planning, implementation, domain, and
-release records they point to. Inspect the working tree and recent Git history.
+release records they point to. Inspect the working tree, recent Git history,
+and every local and remote branch that is not merged into the default branch.
 Find the active effort, its specification, unresolved Issues, current frontier,
-known blockers, and the latest test evidence.
+known blockers, unmerged branches, and the latest test evidence.
 
 Separate repository evidence from conversational belief. If the two disagree,
 verify what can be verified and record the uncertainty that remains. This step
 is complete when the latest completed outcome, current state, nearest next
-action, blockers, dirty changes, and test state are all known.
+action, blockers, dirty changes, unmerged branches, and test state are all
+known.
 
 ## Close the records
 
@@ -28,8 +30,8 @@ Update each fact only in its owning document:
 - the active Issue records implementation status and blockers
 - the effort README records destination and frontier
 - the roadmap records a short recent, now, and next view
-- the idea garden receives valuable possibilities that were deliberately
-  deferred
+- the roadmap's open threads receive valuable possibilities that were
+  deliberately deferred, each marked as undecided
 - `CONTEXT.md`, user docs, and ADRs receive only durable vocabulary, behavior,
   and decisions they own
 - Git remains the exact change history
@@ -45,7 +47,9 @@ records retain them.
 ## Leave a safe working tree
 
 Preserve unrelated changes. Accurately distinguish finished, unfinished, and
-unverified work. Run checks required by the repository when code changed after
+unverified work. For each unmerged branch, record in the roadmap what it holds
+and whether it should be merged, continued, or dropped; merge or delete one
+only when the user says so. Run checks required by the repository when code changed after
 the latest trustworthy result. Commit only the coherent work the repository
 policy and user authorization allow; otherwise leave the remaining changes
 named explicitly.
@@ -58,7 +62,7 @@ from files alone:
 2. What is in progress or deliberately paused?
 3. What exact action should happen next?
 4. What blocks or constrains it?
-5. Which changes and checks remain unresolved?
+5. Which changes, branches, and checks remain unresolved?
 
 Finish with a restart capsule containing those five answers and the relevant
 paths or URLs. This capsule reports the durable state; it does not replace it.
