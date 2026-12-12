@@ -32,7 +32,7 @@ Update each fact only in its owning document:
 - the roadmap records a short recent, now, and next view
 - the roadmap's open threads receive valuable possibilities that were
   deliberately deferred, each marked as undecided
-- `CONTEXT.md`, user docs, and ADRs receive only durable vocabulary, behavior,
+- `GLOSSARY.md`, user docs, and ADRs receive only durable vocabulary, behavior,
   and decisions they own
 - Git remains the exact change history
 
